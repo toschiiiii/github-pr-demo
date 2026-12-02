@@ -1,3 +1,2 @@
-Console.WriteLine("Welcome!");
-Console.WriteLine("Welcome!");
+Console.WriteLine("Good day!");
 Console.WriteLine("Thank you for visiting!");
